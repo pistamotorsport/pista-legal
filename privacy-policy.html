@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Pista</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:        #0a0a0a;
+      --surface:   #111111;
+      --border:    rgba(255, 255, 255, 0.08);
+      --accent:    #e84b0a;
+      --text:      #ffffff;
+      --muted:     rgba(255, 255, 255, 0.55);
+      --subtle:    rgba(255, 255, 255, 0.08);
+    }
+
+    html { background: var(--bg); color: var(--text); }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--bg);
+      padding: 0 16px 80px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 48px 0 36px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+
+    .logo-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(232, 75, 10, 0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-mark svg { display: block; }
+
+    .wordmark {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 6px;
+      color: var(--accent);
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.3px;
+      margin-bottom: 10px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .intro {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 36px;
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.75);
+      line-height: 1.65;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    p {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.75);
+      margin-bottom: 14px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 14px;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: rgba(255, 255, 255, 0.75);
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 14px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      opacity: 0.7;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .card p, .card ul { margin-bottom: 0; }
+    .card ul li:last-child { padding-bottom: 0; }
+
+    .highlight-card {
+      background: rgba(232, 75, 10, 0.06);
+      border-color: rgba(232, 75, 10, 0.25);
+    }
+
+    .divider {
+      height: 1px;
+      background: var(--border);
+      margin: 36px 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 28px;
+      margin-top: 48px;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 24px; }
+      .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo-row">
+      <div class="logo-mark">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z" fill="#e84b0a"/>
+        </svg>
+      </div>
+      <span class="wordmark">PISTA</span>
+    </div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Last updated: June 2026 &nbsp;·&nbsp; Governed by the laws of England and Wales</p>
+  </header>
+
+  <div class="intro">
+    Pista is a motorsport companion app for track day drivers. We collect only what we need to make the app work — your location to time your laps, your profile details to personalise your experience, and your session data to track your progress. We do not sell your data, show you adverts, or share your information with third parties for commercial purposes.
+  </div>
+
+  <!-- 1. Who we are -->
+  <section>
+    <h2>1. Who We Are</h2>
+    <div class="card">
+      <p>Pista is developed and operated as an independent application. For privacy-related enquiries, contact us at <a href="mailto:privacy@pista.app">privacy@pista.app</a>.</p>
+      <p>This policy applies to the Pista mobile application available on the Apple App Store and any associated services.</p>
+    </div>
+  </section>
+
+  <!-- 2. Data we collect -->
+  <section>
+    <h2>2. Data We Collect</h2>
+
+    <div class="card" style="margin-bottom: 12px;">
+      <h3>Location &amp; GPS Data</h3>
+      <p>Pista uses your device's GPS to power core functionality:</p>
+      <ul>
+        <li>Detecting which circuit you are at and automatically selecting it</li>
+        <li>Recording your position at the start/finish line to time each lap</li>
+        <li>Tracking your speed and distance throughout a session</li>
+        <li>Logging elevation changes around the circuit</li>
+      </ul>
+      <p>GPS data is processed on-device in real time. Individual GPS coordinates from your sessions are stored locally on your device in an offline SQLite database and, when you are connected to the internet, synced to your private account on our cloud infrastructure. Your location data is never shared with third parties.</p>
+      <p>We request <strong>foreground location permission only</strong> — Pista cannot access your location when the app is closed or running in the background.</p>
+    </div>
+
+    <div class="card" style="margin-bottom: 12px;">
+      <h3>Profile Data</h3>
+      <p>When you create an account and complete your profile you may optionally provide:</p>
+      <ul>
+        <li><strong>Name</strong> (first and last) — used to personalise your in-app greeting</li>
+        <li><strong>Date of birth</strong> (month and day only — no year is collected) — used for display purposes</li>
+        <li><strong>Country</strong> — used for display purposes</li>
+        <li><strong>Profile photo</strong> — uploaded to a private storage bucket and displayed only within the app</li>
+        <li><strong>Home circuit</strong> — the circuit you select during onboarding, stored in your profile</li>
+      </ul>
+      <p>All profile fields are optional. You can use Pista without completing any of them.</p>
+    </div>
+
+    <div class="card" style="margin-bottom: 12px;">
+      <h3>Garage Data</h3>
+      <p>You can add cars to your garage by providing a make, model, and year. This information is stored in your account and used solely to display your vehicles within the app. It is not used for advertising, analytics, or shared with any third party.</p>
+    </div>
+
+    <div class="card">
+      <h3>Session &amp; Lap Data</h3>
+      <p>When you record a track session, Pista stores:</p>
+      <ul>
+        <li>The circuit you drove at and the date of the session</li>
+        <li>Individual lap times, including the precise device timestamp and GPS coordinates recorded at the moment your vehicle crossed the start/finish line</li>
+        <li>Speed and G-force readings captured during the session</li>
+        <li>Session duration and total lap count</li>
+      </ul>
+      <p>Session data is written to your device first (offline-first architecture) and synced to your private account in Supabase — our cloud database provider — when connectivity is available. All data in Supabase is protected by row-level security, meaning your records are accessible only to your authenticated account.</p>
+    </div>
+  </section>
+
+  <!-- 3. Authentication data -->
+  <section>
+    <h2>3. Authentication</h2>
+    <div class="card">
+      <p>Pista uses Supabase Auth for account management. When you sign up, your email address and a hashed password are stored by Supabase. We never store your password in plain text. Your email address is used only for account authentication and, if you request it, account recovery. We do not send marketing emails.</p>
+    </div>
+  </section>
+
+  <!-- 4. How we use your data -->
+  <section>
+    <h2>4. How We Use Your Data</h2>
+    <div class="card">
+      <p>We use the data described above exclusively to provide and improve the Pista app:</p>
+      <ul>
+        <li>Timing your laps and calculating personal bests</li>
+        <li>Displaying your session history, statistics, and progress over time</li>
+        <li>Personalising your in-app experience (greetings, home circuit, garage)</li>
+        <li>Syncing your data securely across devices via your account</li>
+        <li>Detecting and fixing bugs and crashes (no personally identifiable data is included in crash reports)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. What we do NOT do -->
+  <section>
+    <h2>5. What We Do Not Do</h2>
+    <div class="card highlight-card">
+      <ul>
+        <li>We do <strong>not</strong> sell your personal data to any third party</li>
+        <li>We do <strong>not</strong> display advertising of any kind</li>
+        <li>We do <strong>not</strong> use your data for targeted advertising or profiling</li>
+        <li>We do <strong>not</strong> share your data with analytics companies</li>
+        <li>We do <strong>not</strong> access your location when the app is not open</li>
+        <li>We do <strong>not</strong> collect your location outside of an active recording session</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. Third-party services -->
+  <section>
+    <h2>6. Third-Party Services</h2>
+    <div class="card" style="margin-bottom: 12px;">
+      <h3>Supabase</h3>
+      <p>We use <a href="https://supabase.com" target="_blank" rel="noopener">Supabase</a> to store your account, profile, and session data securely in the cloud. Supabase acts as a data processor on our behalf. Your data is stored in EU-hosted infrastructure. Supabase does not use your data for any purpose other than providing the database service. See the <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase Privacy Policy</a>.</p>
+    </div>
+    <div class="card" style="margin-bottom: 12px;">
+      <h3>Mapbox</h3>
+      <p>We use <a href="https://www.mapbox.com" target="_blank" rel="noopener">Mapbox</a> to render the circuit maps displayed within the app. Mapbox may collect anonymised telemetry about map tile requests. No personally identifiable information is transmitted to Mapbox. See the <a href="https://www.mapbox.com/legal/privacy" target="_blank" rel="noopener">Mapbox Privacy Policy</a>.</p>
+    </div>
+    <div class="card">
+      <h3>Open-Meteo &amp; Open-Topo-Data</h3>
+      <p>We use Open-Meteo to display weather conditions and Open-Topo-Data for elevation information. These services receive only a geographic coordinate (the circuit location) to return data. No account information or personal data is transmitted to these services.</p>
+    </div>
+  </section>
+
+  <!-- 7. Data retention -->
+  <section>
+    <h2>7. Data Retention</h2>
+    <div class="card">
+      <p>Your data is retained for as long as your account is active. You can delete individual sessions from within the app at any time.</p>
+      <p>If you delete your account, all of your personal data — including your profile, session records, lap times, garage, and profile photo — is permanently deleted from our systems within 30 days. This action is irreversible.</p>
+    </div>
+  </section>
+
+  <!-- 8. Your rights -->
+  <section>
+    <h2>8. Your Rights</h2>
+    <div class="card">
+      <p>Under UK data protection law (UK GDPR) you have the right to:</p>
+      <ul>
+        <li><strong>Access</strong> the personal data we hold about you</li>
+        <li><strong>Rectify</strong> inaccurate data — you can edit your profile directly in the app</li>
+        <li><strong>Erase</strong> your data — delete your account via the app or by emailing us</li>
+        <li><strong>Restrict or object</strong> to certain processing of your data</li>
+        <li><strong>Data portability</strong> — request a copy of your data in a machine-readable format</li>
+      </ul>
+      <p>To exercise any of these rights, contact us at <a href="mailto:privacy@pista.app">privacy@pista.app</a>. We will respond within 30 days.</p>
+    </div>
+  </section>
+
+  <!-- 9. Children -->
+  <section>
+    <h2>9. Children's Privacy</h2>
+    <div class="card">
+      <p>Pista is not directed at children under the age of 13. We do not knowingly collect personal data from children under 13. If you believe a child has provided us with personal information, please contact us and we will delete it promptly.</p>
+    </div>
+  </section>
+
+  <!-- 10. Security -->
+  <section>
+    <h2>10. Security</h2>
+    <div class="card">
+      <p>Your data is protected in transit using TLS encryption and at rest using the security controls provided by Supabase, including row-level security policies that ensure your data is accessible only to your authenticated account. Your password is hashed and never stored or transmitted in plain text.</p>
+    </div>
+  </section>
+
+  <!-- 11. Changes -->
+  <section>
+    <h2>11. Changes to This Policy</h2>
+    <div class="card">
+      <p>We may update this privacy policy from time to time. When we do, we will update the "Last updated" date at the top of this page. Significant changes will be communicated via an in-app notice. Continued use of Pista after a policy update constitutes acceptance of the revised terms.</p>
+    </div>
+  </section>
+
+  <!-- 12. Contact -->
+  <section>
+    <h2>12. Contact</h2>
+    <div class="card">
+      <p>For any questions, requests, or concerns about this privacy policy or how we handle your data, please contact:</p>
+      <p><strong>Email:</strong> <a href="mailto:privacy@pista.app">privacy@pista.app</a></p>
+      <p>You also have the right to lodge a complaint with the Information Commissioner's Office (ICO), the UK's supervisory authority for data protection: <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Pista &nbsp;·&nbsp; <a href="mailto:privacy@pista.app">privacy@pista.app</a> &nbsp;·&nbsp; Governed by the laws of England and Wales</p>
+  </footer>
+
+</body>
+</html>
